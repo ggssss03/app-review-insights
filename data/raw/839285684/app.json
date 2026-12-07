@@ -1,20 +1,24 @@
 {
   "app_id": "839285684",
   "url": "https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4",
-  "fetched_at": "2026-11-30T13:16:05+00:00",
+  "fetched_at": "2026-12-07T12:58:58+00:00",
   "data": {
     "app_id": "839285684",
     "track_name": "Workout for Women: Home & Gym",
     "genre": "Health & Fitness",
-    "rating_count": 532600,
-    "avg_rating": 4.84598,
-    "version": "8.5.9",
-    "release_date": "2026-11-27T07:19:21Z",
+    "rating_count": 532676,
+    "avg_rating": 4.84593,
+    "version": "8.5.10",
+    "release_date": "2026-12-05T01:34:07Z",
     "minimum_os_version": "15.0",
     "url": "https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4",
     "storefront": "us",
-    "fetched_at": "2026-11-30T13:16:05+00:00",
+    "fetched_at": "2026-12-07T12:58:58+00:00",
     "raw": {
+      "artistViewUrl": "https://apps.apple.com/us/developer/fast-builder-limited/id596300475?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/45/c5/6b45c54d-e852-d5a8-6423-c68af737d42c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/45/c5/6b45c54d-e852-d5a8-6423-c68af737d42c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/45/c5/6b45c54d-e852-d5a8-6423-c68af737d42c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/37/41/3e374100-0ed3-c942-71b0-322de481fd14/OOG104_Strength_A-Page1_en-US_6.7_01.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/74/a5/b274a55d-fa29-b092-d312-db85efb07643/OOG104_Strength_A-Page1_en-US_6.7_02.jpg/320x480bb.jpg",
@@ -26,26 +30,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/40/ca/a040caea-c6a4-4617-e42c-aa82b19a7349/OOG104_Strength_A-Page1_en-US_6.7_08.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/dc/74/34dc74b2-85bb-5346-9923-b5e4110f33f2/OOG104_Strength_A-Page1_en-US_6.7_09.jpg/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/db/a0/30dba036-8246-3fa7-4d17-460d91b92a7d/OOG104_Strength_A-Page1_en-US_ipad_01.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/4f/c3/794fc38d-2943-e43d-1586-ea19da3630fd/OOG104_Strength_A-Page1_en-US_ipad_02.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/d4/67/d2d4674d-eb0c-7a97-e3d9-d68b4285b7d0/OOG104_Strength_A-Page1_en-US_ipad_03.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/a2/95/30a295e3-88c3-121e-d04c-31a89c54bbdb/OOG104_Strength_A-Page1_en-US_ipad_04.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/2e/06/a42e06a9-1167-5a7a-ca02-e90dbb42578c/OOG104_Strength_A-Page1_en-US_ipad_05.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/46/da/7246da51-f4c2-aeda-5070-e9be792b8a40/OOG104_Strength_A-Page1_en-US_ipad_06.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/b3/27/b3b327c6-d6fc-7ad4-f2bf-559db7f2f815/OOG104_Strength_A-Page1_en-US_ipad_07.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/5e/d7/f75ed704-818b-423d-1f57-1bede3fe49e6/OOG104_Strength_A-Page1_en-US_ipad_08.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/b8/f0/c9b8f0bf-4d06-1081-cd07-db928a6e212d/OOG104_Strength_A-Page1_en-US_ipad_09.jpg/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/54/59/e3545944-6785-80f2-eb4d-eedb96d6e7a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/54/59/e3545944-6785-80f2-eb4d-eedb96d6e7a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/54/59/e3545944-6785-80f2-eb4d-eedb96d6e7a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/fast-builder-limited/id596300475?uo=4",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -180,11 +169,23 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "averageUserRatingForCurrentVersion": 4.84598,
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/db/a0/30dba036-8246-3fa7-4d17-460d91b92a7d/OOG104_Strength_A-Page1_en-US_ipad_01.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/4f/c3/794fc38d-2943-e43d-1586-ea19da3630fd/OOG104_Strength_A-Page1_en-US_ipad_02.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/d4/67/d2d4674d-eb0c-7a97-e3d9-d68b4285b7d0/OOG104_Strength_A-Page1_en-US_ipad_03.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/a2/95/30a295e3-88c3-121e-d04c-31a89c54bbdb/OOG104_Strength_A-Page1_en-US_ipad_04.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/2e/06/a42e06a9-1167-5a7a-ca02-e90dbb42578c/OOG104_Strength_A-Page1_en-US_ipad_05.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/46/da/7246da51-f4c2-aeda-5070-e9be792b8a40/OOG104_Strength_A-Page1_en-US_ipad_06.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/b3/27/b3b327c6-d6fc-7ad4-f2bf-559db7f2f815/OOG104_Strength_A-Page1_en-US_ipad_07.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/5e/d7/f75ed704-818b-423d-1f57-1bede3fe49e6/OOG104_Strength_A-Page1_en-US_ipad_08.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/b8/f0/c9b8f0bf-4d06-1081-cd07-db928a6e212d/OOG104_Strength_A-Page1_en-US_ipad_09.jpg/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "trackViewUrl": "https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4",
       "sellerUrl": "https://7mfitness.com",
-      "averageUserRating": 4.84598,
+      "averageUserRatingForCurrentVersion": 4.84593,
+      "averageUserRating": 4.84593,
       "trackCensoredName": "Workout for Women: Home & Gym",
       "languageCodesISO2A": [
         "AR",
@@ -211,39 +212,38 @@
         "TH",
         "TR"
       ],
-      "fileSizeBytes": "1087105024",
+      "fileSizeBytes": "1088886784",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 532600,
-      "trackViewUrl": "https://apps.apple.com/us/app/workout-for-women-home-gym/id839285684?uo=4",
       "trackContentRating": "4+",
-      "sellerName": "Fast Builder Limited",
-      "primaryGenreName": "Health & Fitness",
-      "primaryGenreId": 6013,
-      "minimumOsVersion": "15.0",
-      "artistId": 596300475,
-      "artistName": "Fast Builder Limited",
+      "userRatingCountForCurrentVersion": 532676,
       "genres": [
         "Health & Fitness",
         "Lifestyle"
       ],
       "price": 0.0,
-      "currentVersionReleaseDate": "2026-11-27T07:19:21Z",
+      "trackId": 839285684,
+      "trackName": "Workout for Women: Home & Gym",
+      "releaseDate": "2014-03-21T16:41:53Z",
       "genreIds": [
         "6013",
         "6012"
       ],
-      "trackId": 839285684,
-      "trackName": "Workout for Women: Home & Gym",
-      "releaseNotes": "Bug fixes and optimizations. \n\nWe're always hard at work on our next update. Make sure to leave us a review and let us know what you would like to see next!\n\nHappy sweating~",
+      "minimumOsVersion": "15.0",
+      "primaryGenreName": "Health & Fitness",
+      "primaryGenreId": 6013,
+      "sellerName": "Fast Builder Limited",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2014-03-21T16:41:53Z",
-      "version": "8.5.9",
+      "currentVersionReleaseDate": "2026-12-05T01:34:07Z",
+      "releaseNotes": "Bug fixes and optimizations. \n\nWe're always hard at work on our next update. Make sure to leave us a review and let us know what you would like to see next!\n\nHappy sweating~",
+      "version": "8.5.10",
       "wrapperType": "software",
       "currency": "USD",
       "description": "** #1 Rated Female Focused Workout App 2024 **\n\nLooking for a workout app that is tailored specifically to your needs? Short on time but still want to get healthier? Workout for Women is the app for you. \n\nWorkout anywhere, anytime. A personal trainer right in your pocket.\n\nTop 10 features of our app:\n\nCustomized workouts - Our app allows you to create your own personalized workout plan based on your fitness goals and preferences.\n\nVariety - We offer a wide range of workouts including yoga, strength training, cardio, and flexibility exercises to keep things interesting and challenging.\n\nEasy to follow - Our app provides step-by-step instructions and video demos to ensure that you are performing each exercise correctly and safely.\n\nConvenience - You can access our workouts anytime, anywhere, so you can fit in a workout whenever it's convenient for you.\n\nMotivation - Our app includes tips and tricks to keep you motivated and on track to achieve your fitness goals.\n\nProgress tracking - You can track your progress and see how far you have come, which can help keep you motivated and on track.\n\nSafety - Our app provides safety guidelines and tips to prevent injury and ensure that you are working out safely and effectively.\n\nExpert guidance - Our app is developed by experienced fitness professionals who are committed to providing you with the highest quality workouts and advice.\n\nBeginner friendly - Whether you are a beginner or an advanced fitness enthusiast, our app has something for everyone.\n\nFun - Our workouts are designed to be enjoyable and fun, so you can look forward to your workouts and stay motivated to achieve your fitness goals.\n\nFree, quick and effective. What are you waiting for? Take control of your health and fitness and sweat with us!\n\nLet 7M help you get healthier today!\n\n\nSUBSCRIPTION INFORMATION\nGet a 7M Supporter subscription and enjoy full access to all features and content. The subscription will automatically renew unless turned off in your iTunes Account Settings at least 24 hours before current period ends. You can go to your iTunes Account settings to manage your subscription and turn off auto-renew. Your iTunes Account will be charged when the purchase is confirmed. If you subscribe before your free trial ends, the rest of your free trial period will be forfeited as soon as your purchase is confirmed.\n\nNote: This app is developed for informational purposes only. You should always consult your physician or doctor before starting any new fitness program.\n\nThis app integrates with the Apple Health app.\n\nTerms of use: https://7mfitness.com/terms-of-use\nPrivacy policy: https://7mfitness.com/privacy-policy",
       "bundleId": "com.oneothergame.7min-fitness",
-      "userRatingCount": 532600
+      "artistId": 596300475,
+      "artistName": "Fast Builder Limited",
+      "userRatingCount": 532676
     }
   }
 }
